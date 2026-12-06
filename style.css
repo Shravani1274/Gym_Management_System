@@ -1,0 +1,156 @@
+
+/* ==============================
+   BASIC STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* Emoji font support */
+.sidebar,
+.sidebar *,
+.main-content,
+.main-content * {
+    font-family: "Segoe UI", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+}
+
+/* ==============================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    background-color: #172033;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.sidebar h4 {
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #344158;
+    color: white;
+}
+
+/* ==============================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+.main-content h2 {
+    color: #172033;
+    font-weight: 700;
+}
+
+.main-content p {
+    color: #64748b;
+}
+
+/* ==============================
+   TOP NAVBAR
+================================= */
+
+.main-content .d-flex h4 {
+    color: #172033;
+    font-weight: 700;
+}
+
+/* ==============================
+   DASHBOARD CARDS
+================================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card h6 {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.card h3 {
+    color: #172033;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* ==============================
+   TABLE
+================================= */
+
+.table {
+    vertical-align: middle;
+}
+
+.table th {
+    color: #475569;
+    font-size: 14px;
+}
+
+.table td {
+    color: #334155;
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .sidebar .nav-link {
+        padding: 9px;
+    }
+
+    .main-content {
+        padding: 20px !important;
+    }
+
+    .main-content .d-flex {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
