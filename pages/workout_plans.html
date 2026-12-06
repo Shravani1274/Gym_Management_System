@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Plans | Gym Management System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <div class="col-md-2 sidebar p-3">
+            <h4 class="text-white mb-4">🏋️ Gym System</h4>
+
+            <ul class="nav flex-column">
+                <li class="nav-item"><a href="../index.html" class="nav-link text-white">🏠 Dashboard</a></li>
+                <li class="nav-item"><a href="members.html" class="nav-link text-white">👥 Members</a></li>
+                <li class="nav-item"><a href="trainers.html" class="nav-link text-white">🧑‍🏫 Trainers</a></li>
+                <li class="nav-item"><a href="membership_plans.html" class="nav-link text-white">🎫 Membership Plans</a></li>
+                <li class="nav-item"><a href="payments.html" class="nav-link text-white">💳 Payments</a></li>
+                <li class="nav-item"><a href="attendance.html" class="nav-link text-white">📅 Attendance</a></li>
+                <li class="nav-item"><a href="workout_plans.html" class="nav-link text-white">🏋️ Workout Plans</a></li>
+                <li class="nav-item"><a href="member_workouts.html" class="nav-link text-white">💪 Member Workouts</a></li>
+                <li class="nav-item"><a href="equipment.html" class="nav-link text-white">⚙️ Equipment</a></li>
+                <li class="nav-item"><a href="events.html" class="nav-link text-white">🎉 Events</a></li>
+                <li class="nav-item"><a href="dietplans.html" class="nav-link text-white">🥗 Diet Plans</a></li>
+                <li class="nav-item"><a href="member_diets.html" class="nav-link text-white">🍎 Member Diets</a></li>
+                <li class="nav-item"><a href="trainer_schedule.html" class="nav-link text-white">🕒 Trainer Schedule</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-md-10 main-content p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2>🏋️ Workout Plans Management</h2>
+                <button class="btn btn-primary">
+                    ➕ Add Workout Plan
+                </button>
+            </div>
+
+            <!-- Workout Plan Cards -->
+            <div class="row mb-4">
+
+                <div class="col-md-4 mb-3">
+                    <div class="card p-3 h-100">
+                        <h5>🏋️ Weight Training</h5>
+                        <p>📊 Level: Beginner</p>
+                        <p>⏱️ Duration: 45 Minutes</p>
+                        <p>🎯 Goal: Strength</p>
+                        <button class="btn btn-outline-primary">👁️ View Details</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card p-3 h-100">
+                        <h5>🏃 Cardio Training</h5>
+                        <p>📊 Level: Intermediate</p>
+                        <p>⏱️ Duration: 30 Minutes</p>
+                        <p>🎯 Goal: Stamina</p>
+                        <button class="btn btn-outline-primary">👁️ View Details</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card p-3 h-100">
+                        <h5>🧘 Yoga Training</h5>
+                        <p>📊 Level: All Levels</p>
+                        <p>⏱️ Duration: 60 Minutes</p>
+                        <p>🎯 Goal: Flexibility</p>
+                        <button class="btn btn-outline-primary">👁️ View Details</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Workout Plans Table -->
+            <div class="card p-3">
+
+                <h5 class="mb-3">📋 All Workout Plans</h5>
+
+                <input
+                    type="text"
+                    id="workoutSearch"
+                    class="form-control mb-3"
+                    placeholder="🔍 Search workout, level or goal..."
+                >
+
+                <div class="table-responsive">
+                    <table class="table table-hover">
+
+                        <thead>
+                            <tr>
+                                <th>🆔 Workout ID</th>
+                                <th>🏋️ Workout Name</th>
+                                <th>📊 Level</th>
+                                <th>⏱️ Duration</th>
+                                <th>🎯 Goal</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="workoutTable">
+
+                            <tr>
+                                <td>1</td>
+                                <td>🏋️ Weight Training</td>
+                                <td>Beginner</td>
+                                <td>45 Minutes</td>
+                                <td>💪 Strength</td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>🏃 Cardio Training</td>
+                                <td>Intermediate</td>
+                                <td>30 Minutes</td>
+                                <td>❤️ Stamina</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>🧘 Yoga Training</td>
+                                <td>All Levels</td>
+                                <td>60 Minutes</td>
+                                <td>🤸 Flexibility</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/script.js"></script>
+
+</body>
+</html>
